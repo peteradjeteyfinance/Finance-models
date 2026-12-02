@@ -1,6 +1,6 @@
 # Tesco PLC — DCF Valuation
 
-A discounted cash flow valuation of Tesco PLC, built entirely from first principles in Python. Every function was hand-written and verified step-by-step against manually calculated expected values before being assembled into the full pipeline — this was a deliberate learning exercise, not a copy-pasted template, and the code reflects that (explicit, readable, no external valuation libraries).
+A discounted cash flow valuation of Tesco PLC, built entirely from first principles in Python. ).
 
 ## What this shows
 
